@@ -77,8 +77,8 @@ The full format is in [docs/format.md](docs/format.md). `examples/` has two comp
 
 ### Roadmap
 - [x] **Web CMS**: A visual, browser-based editor for managing configurations.
-- [ ] **AppShell Layouts**: Modular sidebar and dashboard layout presets.
-- [ ] **Expanded Component Library**: Built-in Accordions, Modals, and Carousels.
+- [x] **AppShell Layouts**: Modular sidebar and dashboard layout presets.
+- [x] **Expanded Component Library**: Built-in Accordions, Modals, and Carousels.
 
 ## License
 
